@@ -457,3 +457,6 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Verified on staging: page checker 0 issues; pixel comparison identical except the EN/ES header switch, which the
   site adds asynchronously after load (a timing difference, present on live too).
 - Booking-downtime alerts go to the owner's address (step 10, to set up).
+- Assets: 31 files checked against all 147 live pages + site CSS/JS. Deleted (owner: "delete the 6") the superseded,
+  unreferenced kd-site-20.js, kd-site-22.js, kd-site-21.css, kd-head-9.js, kd-es-native-5.js, kd-intro-1.js
+  (copies in webflow/native). 25 files remain, all in use.
