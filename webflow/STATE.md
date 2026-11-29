@@ -441,5 +441,7 @@ Owner: "2 Do it, 3 Do it, 4 Keep as is, 5 as you wish, 6 keep it, 7 keep them, 8
   animations, the layout uses 620/700/860/900/980/1000px breakpoints that Webflow cannot express (only 479/767/991+),
   and light/dark switches on an attribute. Moving those into classes would change the layout at some widths.
 - Spanish footer signature: "¡Haz el cambio de marcha!" (Localization override on the footer component).
-- Item 6 still open: raw HTML shows related cards linking to /post and the hub link to "#"; kd-site-22.js fixes both
-  on load until "Current Blog Post" / "Primary category" are chosen in the Designer.
+- Item 6 done (owner, in the Designer): related-card link = Collection page > Current Blog Post; hub link =
+  Collection page > Primary category. Raw HTML now has /post/<slug>, /es/post/<slug>, /blog-category/<slug> on all
+  180 post pages. kd-site-23.js (asset 6b0c6e090eeec2afe8a7412e) = kd-site-22.js without the data-slug/data-cat
+  link patch. (The API cannot make these links: a "collectionPage" link without a target renders "#".)
