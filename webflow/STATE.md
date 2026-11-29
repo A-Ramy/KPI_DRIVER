@@ -445,3 +445,15 @@ Owner: "2 Do it, 3 Do it, 4 Keep as is, 5 as you wish, 6 keep it, 7 keep them, 8
   Collection page > Primary category. Raw HTML now has /post/<slug>, /es/post/<slug>, /blog-category/<slug> on all
   180 post pages. kd-site-23.js (asset 6b0c6e090eeec2afe8a7412e) = kd-site-22.js without the data-slug/data-cat
   link patch. (The API cannot make these links: a "collectionPage" link without a target renders "#".)
+
+## 2026-11-29 (evening): old template styles and variables removed (LIVE)
+Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-template-styles-2026-11-29.md.
+- A. Webflow tag styles body, p, a, h1-h5 cleared (old Inter/SUSE fonts, hidden cursor, capitalize, sizes, colours,
+  text-size modes). kd-site-22.css already set all of these; no page uses h5/h6.
+- B. 13 unused classes deleted (btn_main + 4 combos, card-blog, wrapp_blog_card_img, cms_list_blog,
+  container_blog_categories, text-style_s (14), padding-global + isbot_x2, H4); 0 of 143 live pages used them.
+- C. 49 old variables deleted. Only the "KPI DRIVER" collection has variables now. The four old collections are
+  empty; the API cannot delete a collection (remove them in Designer > Variables if wanted).
+- Verified on staging: page checker 0 issues; pixel comparison identical except the EN/ES header switch, which the
+  site adds asynchronously after load (a timing difference, present on live too).
+- Booking-downtime alerts go to the owner's address (step 10, to set up).
