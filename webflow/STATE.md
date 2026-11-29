@@ -425,3 +425,21 @@ Owner: "Go ahead with the Title Case rewrite … do number 6 and anything else y
   reviews and form fields stay as written.
 - Still manual (API cannot set "current item" links): post template related-card link -> Current Blog Post, hub link
   -> Primary category. The two data-slug/data-cat lines in kd-site-22.js cover them until then.
+
+## 2026-11-29 (later): design tokens are native Webflow Variables; Spanish footer tagline (LIVE)
+Owner: "2 Do it, 3 Do it, 4 Keep as is, 5 as you wish, 6 keep it, 7 keep them, 8 later".
+- Webflow Variables collection "KPI DRIVER" (collection-3e579e8e-1d16-8c88-cf09-89b7670a45c3): dark/* (22 colours),
+  light/* (15 light-theme colours), font/display|body|mono, size/step-small|step-0..4, size/radius, radius-sm,
+  max-width. Webflow emits them as --_kpi-driver---<group>--<name>.
+- kd-site-22.css (asset 6b0c611fea37a9f39379a728) = kd-site-21 whose :root and light-theme tokens read those
+  Variables, with the old values as fallbacks. Editing a colour/font/size in the Designer's Variables panel now
+  changes the live site (checked: overriding dark/light ink recolours the page). Site head and the 12 in-page
+  stylesheet embeds point at it. Pixel-identical to the previous live site: 6 pages x 1440/390 x dark/light.
+- The 49 old template variables (Base collection, text-size, padd gap mar, fonts) are unused leftovers; one of them
+  is named --bg like a site token (ours wins). Left in place; delete only with owner approval.
+- Why the rest of the CSS stays in the file: 322 of 675 rules target children (e.g. .card h3), 14 are keyframe
+  animations, the layout uses 620/700/860/900/980/1000px breakpoints that Webflow cannot express (only 479/767/991+),
+  and light/dark switches on an attribute. Moving those into classes would change the layout at some widths.
+- Spanish footer signature: "¡Haz el cambio de marcha!" (Localization override on the footer component).
+- Item 6 still open: raw HTML shows related cards linking to /post and the hub link to "#"; kd-site-22.js fixes both
+  on load until "Current Blog Post" / "Primary category" are chosen in the Designer.
