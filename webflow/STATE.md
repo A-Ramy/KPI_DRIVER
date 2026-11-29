@@ -401,3 +401,27 @@ related to it … do the fallback on 12 as well do 15".
   booking form Spanish on /es. Then deleted the superseded, unreferenced files (kd-site-19.css/.js, kd-site-20.css,
   kd-booking-6.js, kd-head-8.js, kd-es-native-4.js) and the two replaced icon files (Frame 216 1.svg,
   Frame 2085665581.jpg) after checking none of 141 live pages references them.
+
+## 2026-11-29: Title Case is native; the browser recasing routine is gone (LIVE)
+Owner: "Go ahead with the Title Case rewrite … do number 6 and anything else you need".
+- Every English string the old routine recased is now typed in Title Case in Webflow: header, footer and CTA band
+  components; Home, Services, CRM, AI Suite, AI Agent, Team, Contact, Book, Thank You and 404 pages (including the
+  page-level CTA copies on six pages); all 40 English FAQ questions and answers in the CMS. Spanish overrides were
+  untouched (primary edits keep them).
+- kd-site-22.js (asset 6b0c535fc90c9f700fdad31b) = kd-site-20.js without the Title Case routine; the English
+  lifecycle-diagram panel text (tabs, headings, paragraphs, ticks, hand-off and route labels) in its LC data is now
+  Title Case, copied from what the live page showed. SVG labels and aria text were never recased and are unchanged.
+- kd-intro-2.js (asset 6b0c535fc1486c93dc869a79) = kd-intro-1 with "Tap to Skip".
+- kd-es-native-6.js (asset 6b0c567cd5071862372144cb) = v5 plus the Title Case spellings of its English keys
+  ("Client Login", "1 · The Call", …), loaded by kd-head-10.js (asset 6b0c569472dbe3d8453be914).
+- Intentional differences from the old rendering: "Or Book a Discovery Call", "Or See Both on a Call", "Or Ask About
+  It on a Call" (the routine lowercased the "Or"); sample comps read "0.3 mi" (lowercase unit, also correct in the
+  inherited Spanish).
+- Verified: staging then LIVE. tc-resid.js compares every English page's visible text with the old live rendering:
+  only the intentional differences above. Spanish pages compared the same way: unchanged except "$84K" casing and
+  the English "Make the Gear Shift!" tagline (already English on /es before). stg-check 30 pages (EN + ES) 0 issues;
+  Spanish raw-HTML link scan 76 pages 0 issues; FAQs, booking and post templates checked.
+- From now on, type new English copy in Title Case yourself; nothing recases it any more. Blog posts, legal text,
+  reviews and form fields stay as written.
+- Still manual (API cannot set "current item" links): post template related-card link -> Current Blog Post, hub link
+  -> Primary category. The two data-slug/data-cat lines in kd-site-22.js cover them until then.
