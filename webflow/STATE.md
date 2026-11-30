@@ -475,3 +475,17 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Result (median of 3, staging vs live): accessibility Book 85->100, ES Book 85->100; first paint ~0.2-0.3 s faster;
   largest paint unchanged (bound by page size/layout work under Lighthouse's CPU throttling).
 - booking source branch ccr-9f523f3d-oiee4l does not yet carry the kd-booking-8 accessibility edits (patched build).
+
+## 2026-11-30: step 5 accessibility (LIVE)
+- axe-core 4.10.2 scan, 14 pages x EN/ES x dark/light x 1440/390 = 112 views (scratchpad axe/run.js, host as argument).
+  Before: target-size 74, heading-order 8, aside-in-landmark 8, empty table header 8; colour contrast already clean.
+  After (staging and live): 0 issues.
+- Fixes in Webflow: Contact "Book a Discovery Call" rebuilt as h2 (ES "Agenda una llamada"; Spanish copy was locked
+  to h3); post template category box aside -> div; AI Agent comparison table corner cell now holds hidden text
+  (div.sr-only "Feature" / ES "Función") instead of an aria-label.
+- kd-site-24.css (asset 6b0dff99a4ad37f6f4786b4e) linked from the site head and the 12 page embeds:
+  footer bottom links padding 2px (tap areas no longer overlap), .link.arrow inline-block with 2px block padding,
+  .offer>h2 keeps the old h3 look, .kd-cta--row (booking link added next to arrow links) inline-block with
+  margin-bottom -.22em so it never overlaps the arrow link on phones. kd-site-23.css was an intermediate step
+  (superseded, unreferenced). Pixel comparison vs the previous live: identical (first 3 screens, 6 pages, both
+  themes, desktop + phone).
