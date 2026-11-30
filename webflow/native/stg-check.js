@@ -20,7 +20,7 @@ const all = paths.concat(paths.map(p => '/es' + (p === '/' ? '' : p)));
       const links = q('a[href]').map(a => a.getAttribute('href'));
       const out = {
         status: 0, cssN: css.filter(h => /kd-site-22\.css/.test(h)).length, cssO: css.filter(h => /kd-site-21/.test(h)).length,
-        jsN: !!q('script[src*="kd-site-23"]').length, jsO: !!q('script[src*="kd-site-22"]').length,
+        jsN: !!q('script[src*="kd-site-24"]').length, jsO: !!q('script[src*="kd-site-23"]').length,
         h1: q('h1').length, main: q('main#main').length, overflow: document.documentElement.scrollWidth > innerWidth + 1,
         pulsetic: links.filter(h => /pulsetic/.test(h)).length, widget: links.filter(h => /widget\/booking/.test(h)).length,
         enLinks: es ? q('a[href]:not(.lang-toggle)').map(a => a.getAttribute('href')).filter(h => /^\/(?!es(\/|$))[a-z]/.test(h)).length : 0,

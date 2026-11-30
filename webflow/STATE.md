@@ -460,3 +460,18 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Assets: 31 files checked against all 147 live pages + site CSS/JS. Deleted (owner: "delete the 6") the superseded,
   unreferenced kd-site-20.js, kd-site-22.js, kd-site-21.css, kd-head-9.js, kd-es-native-5.js, kd-intro-1.js
   (copies in webflow/native). 25 files remain, all in use.
+
+## 2026-11-30: step 4 speed + accessibility (LIVE)
+- Lighthouse mobile on 10 pages (live): SEO 100, accessibility 100 except Book 85; speed 72-96 (Home and /es lowest).
+  "TypeError: c is not a function" in Lighthouse runs here is a sandbox artefact (jQuery CDN blocked), not on the site.
+- Fixes: kd-booking-8.js (asset 6b0c89d077d6d4459f57d72a) = kd-booking-7 with time slots aria-checked "true"/"false",
+  month grid role=group, day-of-week letters aria-hidden. kd-site-24.js (6b0c89d0454bbd858bdf705f) and
+  kd-es-native-8.js (6b0c8c690e75ea9f68e0fa3d) name the language switch "ES, ver esta página en español" /
+  "EN, view this page in English". kd-es-native-8 exits on non-/es pages and is loaded by a plain <script defer> in the
+  site head; the head loader is now inline (source kd-head-12.inline.js), so no document.write and one fewer
+  render-blocking request. (kd-head-11.js, kd-es-native-7.js superseded.)
+  Book page: the three subheadings rebuilt as h2 (Spanish copies were locked to h3); class kd-h4 got
+  text-transform:inherit natively so h2 does not uppercase them.
+- Result (median of 3, staging vs live): accessibility Book 85->100, ES Book 85->100; first paint ~0.2-0.3 s faster;
+  largest paint unchanged (bound by page size/layout work under Lighthouse's CPU throttling).
+- booking source branch ccr-9f523f3d-oiee4l does not yet carry the kd-booking-8 accessibility edits (patched build).
