@@ -505,3 +505,7 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Sitemap: 9 leftover Spanish-only FAQ items "Q 1".."Q 9" (noindex, empty) excluded; 141 -> 132 URLs.
   Deleting those 9 items needs owner approval.
 - Result (live): 0 titles > 60, 0 descriptions > 160, 0 pages without share image, page checker 0 issues.
+
+## 2026-12-02: step 7 redirects — skipped (owner: "No need for redirects")
+- Proposed 12 rows (KB/article/log-in/placeholders/retired categories -> current pages); not added. All those old
+  paths return the site 404. Revisit only if Search Console reports traffic to them.
