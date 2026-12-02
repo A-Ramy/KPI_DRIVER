@@ -1,0 +1,111 @@
+# Page titles and descriptions on the live site before the step 6 trim (2026-12-02). OGT/OGD = share title/description (=T / =D means copied).
+## /
+T(64) KPI DRIVER | Real Estate Investor CRM, KPI Tracking and AI Suite
+D(179) The command center for real estate investors. One CRM runs your pipelines from first lead to rental, KPI tracking shows where the business stands, and AI Suite access is included.
+OGT =T
+OGD =D
+## /es/
+T(57) KPI DRIVER | CRM y KPIs para inversionistas inmobiliarios
+D(175) El centro de mando para inversionistas inmobiliarios y sus equipos. Un CRM que conecta toda la operación, visibilidad de KPIs en cada pipeline y acceso incluido a la AI Suite.
+OGT =T
+OGD =D
+## /services
+T(49) Services: CRM, AI Suite and AI Agent | KPI DRIVER
+D(184) One platform, three product areas. The Enterprise Optimization Suite includes the CRM and AI Suite access; the AI Agent is an optional addition. Pricing is covered on a discovery call.
+OGT =T
+OGD =D
+## /es/services
+T(48) Servicios: CRM, AI Suite y AI Agent | KPI DRIVER
+D(188) Tres áreas de producto, dos ofertas. La Enterprise Optimization Suite reúne el CRM y el acceso a la AI Suite, con un AI Agent opcional. Los precios se ven en una llamada de descubrimiento.
+OGT =T
+OGD =D
+## /services/crm
+T(55) Real Estate Investor CRM with KPI Tracking | KPI DRIVER
+D(187) A CRM built by real estate investors: connected pipelines for acquisitions, nurture, dispositions, transaction coordination, contractors and rentals, with KPI tracking across all of them.
+OGT =T
+OGD =D
+## /es/services/crm
+T(56) CRM | KPI DRIVER — El motor de tu operación inmobiliaria
+D(180) Un CRM inmobiliario con pipelines dedicados para nurture, adquisiciones, disposiciones, coordinación de transacciones, proveedores y rentas, con seguimiento de KPIs en todos ellos.
+OGT =T
+OGD =D
+## /services/ai-suite
+T(47) AI Suite for Real Estate Investors | KPI DRIVER
+D(212) Nine AI tools supplied alongside the KPI DRIVER CRM: call notes, sales coaching, nurture, underwriting, skiptracing, data enrichment, dashboards, insights and projections. Access included; usage is pay-as-you-go.
+OGT =T
+OGD =D
+## /es/services/ai-suite
+T(47) AI Suite: nueve herramientas de IA | KPI DRIVER
+D(213) La AI Suite de KPI DRIVER: nueve herramientas de IA para captura de llamadas, coaching, underwriting, skiptracing, enriquecimiento de datos, tableros, insights y proyecciones. Acceso incluido, uso de pago por uso.
+OGT =T
+OGD =D
+## /services/ai-agent
+T(52) AI Agent for Real Estate Lead Follow-Up | KPI DRIVER
+D(149) An optional AI Agent that follows up with new and older leads by voice, SMS, email and iMessage, within the rules you set. Call and test it yourself.
+OGT =T
+OGD =D
+## /es/services/ai-agent
+T(61) AI Agent: seguimiento con IA para inversionistas | KPI DRIVER
+D(168) El AI Agent de KPI DRIVER es una oferta opcional y aparte que da seguimiento a leads nuevos y antiguos por voz, SMS, correo e iMessage dentro de las reglas que defines.
+OGT =T
+OGD =D
+## /our-team
+T(21) Our Team | KPI DRIVER
+D(135) Meet the team behind KPI DRIVER: real estate investors, marketers and engineers who built the platform to run their own business first.
+OGT =T
+OGD =D
+## /es/our-team
+T(27) Nuestro equipo | KPI DRIVER
+D(192) Conoce al equipo de KPI DRIVER: inversión inmobiliaria, tecnología, soporte, gestión de cuentas y experiencia financiera detrás de una plataforma creada por inversionistas para inversionistas.
+OGT =T
+OGD =D
+## /contact-us
+T(42) Contact KPI DRIVER | Book a Discovery Call
+D(139) Talk to the KPI DRIVER team. Book a discovery call to cover fit and pricing, or send a message and one of our drivers will get back to you.
+OGT =T
+OGD =D
+## /es/contact-us
+T(61) Contacto | KPI DRIVER — Agenda una llamada o envía un mensaje
+D(157) Agenda una llamada de descubrimiento con KPI DRIVER o envía una consulta general. Teléfono, correo y dirección de KPI DRIVER, LLC en Pembroke Pines, Florida.
+OGT =T
+OGD =D
+## /book-discovery-call
+T(34) Book a Discovery Call | KPI DRIVER
+D(153) Pick a time for a discovery call with KPI DRIVER. We look at how your real estate business runs today and whether the Enterprise Optimization Suite fits.
+OGT =T
+OGD =D
+## /es/book-discovery-call
+T(49) Agenda una llamada de descubrimiento | KPI DRIVER
+D(156) Agenda una llamada de descubrimiento con KPI DRIVER. Revisamos tu operación inmobiliaria, te mostramos el CRM y la AI Suite, y hablamos de encaje y precios.
+OGT =T
+OGD =D
+## /blog
+T(54) Real Estate Investor Blog: CRM, KPIs & AI | KPI DRIVER
+D(113) Practical guides and articles on real estate CRMs, KPI tracking, automation and AI for investors and their teams.
+OGT =T
+OGD =D
+## /es/blog
+T(53) Blog para inversionistas: CRM, KPIs e IA | KPI DRIVER
+D(129) Guías prácticas sobre CRM inmobiliario, seguimiento de KPIs, automatización e IA para inversionistas inmobiliarios y sus equipos.
+OGT =T
+OGD =D
+## /policies/privacy-policy
+T(27) Privacy Policy | KPI DRIVER
+D(134) How KPI DRIVER collects, uses, shares, secures and keeps your information, your rights over it, and how we use cookies on our website.
+OGT =T
+OGD =D
+## /es/policies/privacy-policy
+T(35) Política de privacidad | KPI DRIVER
+D(147) Cómo KPI DRIVER recopila, usa, comparte, protege y conserva tu información, tus derechos sobre ella y cómo usamos las cookies en nuestro sitio web.
+OGT =T
+OGD =D
+## /policies/terms-conditions
+T(31) Terms & Conditions | KPI DRIVER
+D(155) The terms for using KPI DRIVER: the services we provide, your responsibilities, subscription and billing, intellectual property, liability and termination.
+OGT =T
+OGD =D
+## /es/policies/terms-conditions
+T(35) Términos y condiciones | KPI DRIVER
+D(182) Los términos para usar KPI DRIVER: los servicios que prestamos, tus responsabilidades, la suscripción y la facturación, la propiedad intelectual, la responsabilidad y la terminación.
+OGT =T
+OGD =D

@@ -489,3 +489,19 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
   margin-bottom -.22em so it never overlaps the arrow link on phones. kd-site-23.css was an intermediate step
   (superseded, unreferenced). Pixel comparison vs the previous live: identical (first 3 screens, 6 pages, both
   themes, desktop + phone).
+
+## 2026-12-02: step 6 technical SEO (LIVE)
+- Audit of every sitemap URL (webflow/seo/seo-audit.py HOST OUT.json). Already fine: canonicals, hreflang (en/es/x-default)
+  in pages and sitemap, html lang, og/twitter tags, thank-you pages noindex.
+- Static pages: 12 descriptions trimmed to <=160 (EN+ES), Home EN title 64->56, ES titles aligned to "Topic | KPI DRIVER"
+  (CRM, Contact, AI Agent). Old wording: webflow/backup/seo-titles-descriptions-2026-12-02.txt. Share text copies these.
+- Blog posts: new CMS fields "SEO Title" (slug seo-title-2) and "SEO Description" (seo-description-2), filled for all
+  45 posts EN+ES (source: webflow/seo/blog-post-seo-fields.py). Post template SEO title = SEO Title + " | KPI DRIVER",
+  description = SEO Description. Visible headline (Name) and card summary unchanged. New posts must fill both fields,
+  or their search title/description will be empty.
+- Blog category template share image = default KPI DRIVER image (no category had its own). Three ES category
+  descriptions (also the page intro line) trimmed by ~20 characters.
+- ES Services page now carries the SoftwareApplication structured data (Spanish), like EN.
+- Sitemap: 9 leftover Spanish-only FAQ items "Q 1".."Q 9" (noindex, empty) excluded; 141 -> 132 URLs.
+  Deleting those 9 items needs owner approval.
+- Result (live): 0 titles > 60, 0 descriptions > 160, 0 pages without share image, page checker 0 issues.
