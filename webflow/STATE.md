@@ -513,3 +513,5 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 ## 2026-12-04: step 8 analytics — GA4 chosen, owner will set it up later; step 9 (cookie banner) waits for it
 - Booking health check for step 10: GET https://www.kpidriver.com/api/booking/slots?start=1764547200000&end=1893456000000&timezone=America%2FNew_York
   returns {"YYYY-MM-DD":{"slots":[...]}} when healthy (keyword "slots"); {} or an error when broken or no open times.
+- Step 10 (booking downtime alert): skipped for now by owner. Options offered: UptimeRobot keyword monitor on the URL
+  above (5-min, recommended) or an hourly scheduled check emailing the owner's address.
