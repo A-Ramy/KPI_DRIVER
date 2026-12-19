@@ -590,3 +590,7 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
   and the booking click sent a batched event hit.
 - 2026-12-19: owner deleted the empty template variable collections text-size, padd gap mar, fonts. "Base collection" (empty) stays:
   Webflow greys out Delete on the default collection. KPI DRIVER collection intact (49 variables). Nothing published (not needed).
+- 2026-12-19: Boast caption typos cancelled by owner (not to be suggested again).
+- Owner-requested one-shot reminders (push notification, no connectors, no tools):
+  trig_01SAnFfysGtaNAZzAzfRLmTJ "Reminder: mark GA4 key events" 2026-12-21 13:00 ET;
+  trig_01S1VpoAzaKiw1d9LVFxP1DW "Reminder: check Search Console indexing" 2027-01-05 13:00 ET.
