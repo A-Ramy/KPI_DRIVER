@@ -529,3 +529,5 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Items Q 1..Q 9 (Spanish variant only, no answer, no page flags) unpublished from live, then deleted.
   Data saved in webflow/backup/faq-q1-q9-deleted-2026-12-19.json. Their /es/faq/<slug> URLs now 404; sitemap still 132.
 - Checked: https://kpidriver.com/* 301 -> https://www.kpidriver.com/*; http -> https; robots.txt lists the sitemap.
+- Site backup saved by the owner in Webflow (Site settings > Backups), 2026-12-19, after steps 1-6 + cleanup.
+  The MCP connection lacks backups:read/backups:write scopes, so backups are created by the owner.
