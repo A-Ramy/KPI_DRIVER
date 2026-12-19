@@ -558,3 +558,11 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Fix: owner changed Webflow robots.txt to "User-agent: * / Disallow:" (Site settings > SEO). Live robots.txt verified;
   /thank-you and /es/thank-you keep <meta name="robots" content="noindex">. Owner to click Validate fix.
 - Bing Webmaster Tools: site imported from Search Console and sitemap submitted by the owner (2026-12-19).
+
+## 2026-12-19: social links aligned with the Google Business Profile (LIVE)
+- Owner: Google Business Profile links are right. KD Footer (native) component a9ac0ddf-6026-8ce8-e2d5-ba87382680f1:
+  Facebook -> https://www.facebook.com/KPIDRIVER/ (was /KPI_DRIVER), X -> https://x.com/KPI_DRIVER (was /KPIDriver),
+  TikTok -> https://www.tiktok.com/@KPI_DRIVER (was @kpidriver). Spanish footer inherits them.
+- Home JSON-LD Organization (EN + ES): same sameAs fix + telephone "+1-786-822-8188". Before: webflow/backup/home-jsonld-before-2026-12-19.json.
+- Business Profile checked by owner: phone (786) 822-8188 and website https://www.kpidriver.com/ match the site.
+- Verified: staging = live apart from these links (5 pages, 0 other diffs); live: 0 of 132 sitemap pages carry the old links.
