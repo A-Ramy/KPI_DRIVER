@@ -606,3 +606,22 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - If an FAQ question/answer is edited on the page, update the matching JSON-LD (Page settings > Schema markup) too.
 - Note: Google shows FAQ rich results only for authoritative government/health sites since 2023; the markup mainly
   helps Bing, Copilot and AI answer engines.
+
+## 2026-12-19: audit fixes (owner: "Fix all three")
+- LIVE: kd-site-26.css (asset 6b25f1fe6125358d8e8269ae, md5 29bf4d91...) = kd-site-24 + `.footer__bottom p{line-height:1.9}`
+  (ES phone footer tap targets) + `.kdb .kdb__gear-n{color:color-mix(in srgb,var(--c) 50%,var(--kdb-text))}` replacing the
+  theme-based light override (booking step number now follows the panel's own text colour: was 3.94:1 on dark panels and
+  1.68:1 on the dark booking panel inside light theme). Site head <link> + the 12 page stylesheet embeds point at -26.
+  kd-site-25 was an intermediate asset (6b25ee3b5c8bf76626a0438e), never live; unreferenced, can be deleted.
+  Rollback: head <link> + 12 embeds back to 6b0dff99a4ad37f6f4786b4e_kd-site-24.css.
+- LIVE: Privacy policy section 8 "Text Messages (SMS)" (EN elements ee9c146f.../02cdf880.../bf56564c..., ES via Localization):
+  opt-in use, frequency, rates, STOP/HELP, (786) 822-8188, no sharing of mobile numbers/opt-in data with third parties for
+  marketing. Sections 8-9 renumbered to 9-10; section 3 intro now excludes mobile numbers/SMS consent from sharing.
+- Verified: staging vs live = only the stylesheet link and privacy text (132 pages); axe on 11 pages x 4 views with forms
+  loaded: 0 issues of ours (remaining: Elfsight reviews widget slider dots, third party). Live: 132/132 on kd-site-26.
+- PREPARED, NOT LIVE (needs owner OK to push the bridge branch ccr-9f523f3d-oiee4l, which Webflow Cloud deploys from):
+  SMS consent optional. Bridge commit c2b72b3 (local worktree branch sms-optional-local, based on b5c0b06): book() no
+  longer requires consent, sets HighLevel SMS DND active + note "SMS consent: NO" when unticked; contact() passes
+  sms_consent "No" instead of rejecting. Mock tests pass. Client webflow/native/kd-booking-10.js (md5 f14fcceb...) =
+  kd-booking-9 with the 3 consent fields req:!1. Order: bridge deployed first, then booking-10 in the site footer.
+  Owner must make sure the HighLevel contact-form workflow only texts sms_consent = Yes.
