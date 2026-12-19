@@ -644,3 +644,7 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Item 7: false alarm. The favicon files are 32/48/180/192/512 px exactly as labelled (Webflow resizes them; only the
   file names say 32/180). Nothing changed.
 - Verified: staging vs live = only the head GA4 loader and the consent script (132 pages); live 132/132 updated.
+- 2026-12-19: owner approved deleting all unused assets ("they are saved in the repo"). Deleted 13 from Webflow Assets:
+  kd-site-25.css, kd-site-24.css, kd-site-23.css, kd-site-22.css, kd-site-23.js, kd-booking-9/8/7.js, kd-consent-1.js,
+  kd-es-native-7/6.js, kd-head-11/10.js. Copies of all are in webflow/native/. Rollback to one of them now means
+  re-uploading it (new URL). Remaining assets (25): all referenced by the live site.
