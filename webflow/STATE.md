@@ -585,3 +585,6 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Checks: staging vs live 0 diffs except the intended ones (10 pages); axe 0 violations with banner (EN dark desktop, ES light phone,
   privacy page); booking dialog still opens; live: all 132 sitemap pages carry GA4 + banner + booking-9.
 - Owner to do in GA4: mark discovery_call_booked and contact_form_sent as Key events (Admin > Events) once they appear.
+- Live GA4 check (sandbox now allows www.googletagmanager.com + region1.google-analytics.com): gtag.js 200; before consent one
+  cookieless page_view hit to G-L5TPJY08PQ with gcs=G100 and no _ga cookies; after Accept gcs=G101, cookies _ga and _ga_L5TPJY08PQ set,
+  and the booking click sent a batched event hit.
