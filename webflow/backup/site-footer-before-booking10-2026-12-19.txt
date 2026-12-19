@@ -1,0 +1,3 @@
+<!-- KPI DRIVER booking + contact forms. Booking times, bookings and contact messages go through the Webflow Cloud app at /api/booking (booking-form/bridge/webflow-cloud). kd-booking-9 = kd-booking-8 with its events sent through window.kdPush (GA4, see head). -->
+<script>window.KD_BOOKING_CONFIG={slotsUrl:"/api/booking/slots",bookUrl:"/api/booking/book",contactUrl:"/api/booking/contact"};</script>
+<script defer src="https://cdn.prod.website-files.com/68974c57cac027f80fdf883f/6b25e3660bbffcab81047eea_kd-booking-9.js"></script>

@@ -619,9 +619,13 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
   marketing. Sections 8-9 renumbered to 9-10; section 3 intro now excludes mobile numbers/SMS consent from sharing.
 - Verified: staging vs live = only the stylesheet link and privacy text (132 pages); axe on 11 pages x 4 views with forms
   loaded: 0 issues of ours (remaining: Elfsight reviews widget slider dots, third party). Live: 132/132 on kd-site-26.
-- PREPARED, NOT LIVE (needs owner OK to push the bridge branch ccr-9f523f3d-oiee4l, which Webflow Cloud deploys from):
+- LIVE (owner: "Push and switch"; bridge pushed to ccr-9f523f3d-oiee4l as c2b72b3, deployed ~05:19 UTC 2026-12-19):
   SMS consent optional. Bridge commit c2b72b3 (local worktree branch sms-optional-local, based on b5c0b06): book() no
   longer requires consent, sets HighLevel SMS DND active + note "SMS consent: NO" when unticked; contact() passes
   sms_consent "No" instead of rejecting. Mock tests pass. Client webflow/native/kd-booking-10.js (md5 f14fcceb...) =
   kd-booking-9 with the 3 consent fields req:!1. Order: bridge deployed first, then booking-10 in the site footer.
   Owner must make sure the HighLevel contact-form workflow only texts sms_consent = Yes.
+  Site footer now loads kd-booking-10.js (asset 6b2613fddb03559be59e435e). Rollback: footer back to
+  6b25e3660bbffcab81047eea_kd-booking-9.js (webflow/backup/site-footer-before-booking10-2026-12-19.txt) AND revert the
+  bridge to b5c0b06. Verified: staging = live except the script; box not required; empty submit flags only
+  name/email/phone; live 132/132 on booking-10. Bridge probe: unticked booking no longer gets the 400 consent error.
