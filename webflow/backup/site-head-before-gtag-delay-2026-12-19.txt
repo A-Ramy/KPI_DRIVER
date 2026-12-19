@@ -1,0 +1,4 @@
+<!-- KPI DRIVER Google Analytics 4 (G-L5TPJY08PQ) with Consent Mode: no analytics cookies until the visitor clicks Accept in the cookie banner (kd-consent-1.js, footer). kdPush sends the booking events (discovery_call_booked, contact_form_sent, ...) to GA4. Source: webflow/native/kd-ga4-head-1.html -->
+<script>...unchanged inline consent snippet...</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5TPJY08PQ"></script>
+(rest of the head unchanged; rollback = put the async gtag <script> line back and remove the kd-ga4 loader)

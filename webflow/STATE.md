@@ -629,3 +629,18 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
   6b25e3660bbffcab81047eea_kd-booking-9.js (webflow/backup/site-footer-before-booking10-2026-12-19.txt) AND revert the
   bridge to b5c0b06. Verified: staging = live except the script; box not required; empty submit flags only
   name/email/phone; live 132/132 on booking-10. Bridge probe: unticked booking no longer gets the 400 consent error.
+
+## 2026-12-19: audit items 4, 5, 7 (owner: "Do 4 5 and 7 / 6 is my preference")
+- Item 6 (Title Case body copy): owner's style choice, keep as is. Don't suggest again.
+- Item 4 LIVE: kd-consent-2.js (asset 6b2616b23f0a22314c56f146, source native/kd-consent-2.src.js) = kd-consent-1 plus a
+  phone layout (<=600px): full-width bottom bar, title inline, 40px buttons. Banner height on iPhone 13: 29% -> 18% of the
+  screen; iPhone SE: 34% -> 24%. axe on the banner (phone, light/dark, EN/ES): 0 issues.
+- Item 5 LIVE: site head now loads gtag.js on the first scroll/tap/key press or 4 s after page load
+  (native/kd-ga4-head-2.html). Consent defaults and kdPush still queue in dataLayer before it loads, so nothing is lost.
+  mousemove was tried and dropped: Chrome fires a synthetic mousemove during load. Live Lighthouse mobile, Home EN:
+  82-85 -> 91-95 (TBT 280-310 ms -> 50 ms). ES home is held back by the es-wait cover (FCP ~3.3 s), unchanged.
+  Rollback: webflow/backup/site-head-before-gtag-delay-2026-12-19.txt (restore the async gtag tag) and footer
+  kd-consent-1 (asset 6b25e3661b623adc3c656182).
+- Item 7: false alarm. The favicon files are 32/48/180/192/512 px exactly as labelled (Webflow resizes them; only the
+  file names say 32/180). Nothing changed.
+- Verified: staging vs live = only the head GA4 loader and the consent script (132 pages); live 132/132 updated.
