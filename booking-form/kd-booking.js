@@ -165,7 +165,7 @@
       { name: "difficulties", cf: "crnTGUSW3StY8VTOqaR2", label: "What Difficulties Are You Facing In Your Business Generally?", type: "textarea", req: true },
       { name: "expectations", cf: "EI2ls6K7uJFe75PmRPaX", label: "What Are Your Expectations With KPI DRIVER?", type: "textarea", req: true },
       { name: "startWhen", cf: "U26ojrxlzQxC1kwAMvki", label: "How Soon Are You Looking To Start?", type: "radio", req: true, options: ["ASAP", "Next Month", "Start of Next Quarter", "No Specific Timeline"], inline: true },
-      { name: "smsConsent", label: CONSENT_TEXT, type: "consent", req: true }
+      { name: "smsConsent", label: CONSENT_TEXT, type: "consent", req: false }
     ] }
   ];
   var CAMPAIGN_FIELD = "O5yyMN7TXsWzblxrHUfO";
@@ -177,14 +177,14 @@
       { name: "lastName", std: "lastName", label: "Last Name", type: "text", req: true, ph: "Last Name", auto: "family-name", half: true },
       { name: "email", std: "email", label: "Email", type: "email", req: true, ph: "Email", auto: "email", half: true },
       { name: "phone", std: "phone", label: "Phone", type: "tel", req: true, ph: "Phone", auto: "tel", half: true },
-      { name: "smsConsent", label: CFG.contactConsentText || CONSENT_TEXT, type: "consent", req: true }
+      { name: "smsConsent", label: CFG.contactConsentText || CONSENT_TEXT, type: "consent", req: false }
     ] },
     // the consent box shows again here, already ticked: it is the same answer, not a second consent
     { key: "inquiry", title: "Your inquiry", gear: "Your inquiry", eyebrow: "Contact us", fields: [
       { name: "businessName", key: "business_name", cf: "st1eCAFAHDcgPM4VvtNn", std: "companyName", label: "Business Name", type: "text", req: true, ph: "Business Name", auto: "organization" },
       { name: "plan", key: "which_bundle_are_you_interested_in", cf: "zntmhqZEVR510izM1Amv", label: "Which Bundle Are You Interested In", type: "select", req: true, options: ["Enterprise Optimization Suite + AI Agent", "Enterprise Optimization Suite", "Don't Know Yet"] },
       { name: "message", key: "your_message", cf: "2qGuyylBHmeIFy4ZQITo", label: "Your Message", type: "textarea", ph: "Your Message" },
-      { name: "smsConsent", label: CFG.contactConsentText || CONSENT_TEXT, type: "consent", req: true }
+      { name: "smsConsent", label: CFG.contactConsentText || CONSENT_TEXT, type: "consent", req: false }
     ] }
   ];
 

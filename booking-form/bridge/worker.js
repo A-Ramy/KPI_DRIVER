@@ -98,7 +98,7 @@ async function book(request, env) {
   const c = b.contact || {};
   const email = str(c.email, 200).toLowerCase();
   if (!str(c.firstName) || !str(c.lastName) || !isEmail(email) || !str(c.phone)) return { status: 400, body: { ok: false, code: 'invalid', message: 'Please fill in your name, email and phone.' } };
-  if (!b.consent || b.consent.sms !== true) return { status: 400, body: { ok: false, code: 'invalid', message: 'Please tick the SMS consent box.' } };
+  const smsOk = !!(b.consent && b.consent.sms === true);                                  // SMS consent is optional (not a condition of booking)
   const start = Date.parse(b.slot && b.slot.start);
   if (!start || start < Date.now() + 5 * 60000) return { status: 409, body: { ok: false, code: 'slot_taken', message: 'That time is no longer available. Please pick another one.' } };
   const duration = Number(env.DURATION_MIN || DEFAULTS.DURATION_MIN);
@@ -112,7 +112,8 @@ async function book(request, env) {
     companyName: str(c.companyName, 120), address1: str(c.address1, 200), city: str(c.city, 80), state: str(c.state, 80),
     postalCode: str(c.postalCode, 20), country: str(c.country, 2).toUpperCase(), timezone: tz, source: env.CONTACT_SOURCE || DEFAULTS.CONTACT_SOURCE,
     customFields: pickFields(b.customFields),
-    dndSettings: { sms: { status: 'inactive', message: 'SMS consent given on the website booking form' } }
+    dndSettings: { sms: smsOk ? { status: 'inactive', message: 'SMS consent given on the website booking form' }
+                              : { status: 'active', message: 'No SMS consent on the website booking form' } }
   }));
   const contactId = up.data && up.data.contact && up.data.contact.id;
   if (!up.ok || !contactId) return { status: 502, body: { ok: false, code: 'crm_error', message: "We couldn't save your details. Please try again, or email info@kpidriver.com." } };
@@ -137,8 +138,8 @@ async function book(request, env) {
     `Website booking · ${source}`,
     `Call: ${str(b.slot.display, 120) || new Date(start).toISOString()} (${tz})`, '',
     ...(Array.isArray(b.answers) ? b.answers : []).slice(0, 60).map(a => `${str(a.q, 200)}: ${str(a.a, 2000)}`), '',
-    `SMS consent: YES · ${str(b.consent.at, 40)} · IP ${ip || 'n/a'} · ${str(b.consent.page, 500)}`,
-    `Consent text: ${str(b.consent.text, 1000)}`, '',
+    smsOk ? `SMS consent: YES · ${str(b.consent.at, 40)} · IP ${ip || 'n/a'} · ${str(b.consent.page, 500)}` : 'SMS consent: NO (box not ticked; SMS DND set)',
+    smsOk ? `Consent text: ${str(b.consent.text, 1000)}` : '', '',
     `Page: ${str(ctx.page_url, 500)}`, `Landing page: ${str(ctx.landing_page, 500)}`, `Referrer: ${str(ctx.first_referrer || ctx.referrer, 500) || 'direct'}`,
     ...['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'msclkid'].filter(k => ctx[k]).map(k => `${k}: ${str(ctx[k], 200)}`)
   ].join('\n');
@@ -184,7 +185,7 @@ async function contact(request, env, origin) {
   const email = str(b.email, 200).toLowerCase();
   if (!str(b.first_name) || !str(b.last_name) || !isEmail(email) || str(b.phone, 40).replace(/\D/g, '').length < 7)
     return { status: 400, body: { ok: false, code: 'invalid', message: 'Please fill in your name, email and phone.' } };
-  if (b.sms_consent !== 'Yes') return { status: 400, body: { ok: false, code: 'invalid', message: 'Please tick the SMS consent box.' } };
+  if (b.sms_consent !== 'Yes') b.sms_consent = 'No';                                       // SMS consent is optional; HighLevel must only text 'Yes'
   const out = {};
   for (const k of CONTACT_KEYS) { const v = str(b[k], CONTACT_LONG[k] || 300); if (v) out[k] = v; }
   out.email = email;
