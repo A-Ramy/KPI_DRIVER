@@ -1,0 +1,25 @@
+=== SITE HEAD CODE ===
+<!-- KPI DRIVER site-wide (all pages): theme + gear (inline, from webflow/native/kd-head-12.inline.js), Spanish helper, fonts, main stylesheet. kd-site-24.css reads its colours, fonts and sizes from the Webflow Variables collection "KPI DRIVER". -->
+<script>(function(){var p=location.pathname.replace(/^\/(es|kd-)\/?/,'/').replace(/\/$/,'')||'/',m={'/':1,'/services':2,'/services/crm':3,'/services/ai-suite':4,'/services/ai-agent':5,'/our-team':6,'/contact-us':8,'/book-discovery-call':9},g=m[p]||(/^\/(blog|post)/.test(p)?7:10);document.documentElement.setAttribute('data-gear',g)})();(function(){var d=document.documentElement;try{if(!d.hasAttribute('data-theme')){var s=null;try{s=localStorage.getItem('kd-theme')}catch(e){}d.setAttribute('data-theme',s||(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'))}if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('anim')}catch(e){}var g=+d.getAttribute('data-gear')||0,S=function(){try{sessionStorage.setItem('kd-from',g)}catch(e){}};addEventListener('pagehide',S);addEventListener('pageswap',S);addEventListener('pagereveal',function(e){if(!e.viewTransition)return;var f=null;try{f=sessionStorage.getItem('kd-from')}catch(x){}if(f===null)return;var c=+f>g?'vt-down':'vt-up',z=function(){d.classList.remove('vt',c)};d.classList.add('vt',c);e.viewTransition.finished.then(z,z)})})();(function(){var r=document.documentElement;if(/^\/es(\/|$)/.test(location.pathname)){r.classList.add('es-wait');setTimeout(function(){r.classList.remove('es-wait')},3000)}})();</script>
+<style>html.es-wait body{visibility:hidden}</style>
+<script defer src="https://cdn.prod.website-files.com/68974c57cac027f80fdf883f/6b0c8c690e75ea9f68e0fa3d_kd-es-native-8.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdn.prod.website-files.com/68974c57cac027f80fdf883f/6b0dff99a4ad37f6f4786b4e_kd-site-24.css">
+
+<!-- KPI DRIVER intro: cover the page in navy before first paint, on the first page of a visit only. kd-intro.js (footer) takes over; if it hasn't within 8 s, the cover lifts on its own. -->
+<style>html.kd-intro-on::after{content:"";position:fixed;inset:0;z-index:2147483646;background:#060a10}</style>
+<script>(function(){try{if(sessionStorage.getItem("kd-intro-seen")||/[?&]nointro\b/.test(location.search))return;var d=document.documentElement;d.classList.add("kd-intro-on");setTimeout(function(){d.classList.remove("kd-intro-on")},8000)}catch(e){}})();</script>
+
+<!-- KPI DRIVER booking + contact forms: styles -->
+<link rel="stylesheet" href="https://cdn.prod.website-files.com/68974c57cac027f80fdf883f/6afcd30a34c9736907449f20_kd-booking-2.css">
+
+=== SITE FOOTER CODE ===
+<!-- KPI DRIVER booking + contact forms. Booking times, bookings and contact messages go through the Webflow Cloud app at /api/booking (booking-form/bridge/webflow-cloud). kd-booking-8 = kd-booking-7 (Spanish labels on /es, booking-page links) + calendar accessibility fixes. -->
+<script>window.KD_BOOKING_CONFIG={slotsUrl:"/api/booking/slots",bookUrl:"/api/booking/book",contactUrl:"/api/booking/contact"};</script>
+<script defer src="https://cdn.prod.website-files.com/68974c57cac027f80fdf883f/6b0c89d077d6d4459f57d72a_kd-booking-8.js"></script>
+<!-- KPI DRIVER first-load intro (Rev & Shift, half speed). Source: intro/kd-intro.src.js. kd-intro-2 = kd-intro-1 with the skip label in Title Case. -->
+<script defer src="https://cdn.prod.website-files.com/68974c57cac027f80fdf883f/6b0c535fc1486c93dc869a79_kd-intro-2.js"></script>
+<!-- KPI DRIVER site interactions (all pages). kd-site-24 = kd-site-23 with the language switch named "ES, ..." for screen readers. -->
+<script src="https://cdn.prod.website-files.com/68974c57cac027f80fdf883f/6b0c89d0454bbd858bdf705f_kd-site-24.js" defer></script>

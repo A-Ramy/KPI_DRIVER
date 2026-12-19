@@ -568,3 +568,20 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Verified: staging = live apart from these links (5 pages, 0 other diffs); live: 0 of 132 sitemap pages carry the old links.
 - Owner confirmed the Business Profile address matches the site (1858 NW 141st Ave, Pembroke Pines, FL 33028).
 - 2026-12-19: owner cancelled the booking alert entirely (no UptimeRobot either). Step 10 closed unless the owner reopens it.
+
+## 2026-12-19: steps 8 + 9 GA4 and cookie banner — LIVE
+- GA4 property "kpidriver.com", Measurement ID G-L5TPJY08PQ (owner created it; industry: business/SaaS, not real estate).
+- Site head code: Consent Mode v2 default (ads_* denied always; analytics_storage denied unless localStorage "kd-consent"="granted"),
+  gtag config, window.kdPush (pushes to dataLayer AND sends gtag event), then gtag.js. Source: webflow/native/kd-ga4-head-1.html.
+- Footer: kd-booking-9.js (asset 6b25e3660bbffcab81047eea) = kd-booking-8 with its 3 dataLayer pushes routed through window.kdPush
+  (falls back to plain dataLayer.push if kdPush is missing). Events: discovery_call_open, discovery_call_scheduler_open,
+  discovery_call_booked, contact_form_sent (with booking_source).
+- Footer: kd-consent-1.js (asset 6b25e3661b623adc3c656182, source webflow/native/kd-consent-1.src.js): EN/ES banner bottom-left,
+  equal Decline/Accept, privacy link; stores choice in localStorage "kd-consent"; Decline also deletes _ga cookies;
+  injects "Cookie Settings"/"Configuración de cookies" after Terms in .footer__bottom; sends gtag events for [data-event] clicks
+  (discovery_call_click, client_login_click, with link_label) and consent_granted.
+- Privacy policy section 7 rewritten (EN via element set_text, ES via localization), date line now "Last Updated: 12/19/2026".
+- Old head/footer code: webflow/backup/site-code-before-ga4-2026-12-19.txt.
+- Checks: staging vs live 0 diffs except the intended ones (10 pages); axe 0 violations with banner (EN dark desktop, ES light phone,
+  privacy page); booking dialog still opens; live: all 132 sitemap pages carry GA4 + banner + booking-9.
+- Owner to do in GA4: mark discovery_call_booked and contact_form_sent as Key events (Admin > Events) once they appear.
