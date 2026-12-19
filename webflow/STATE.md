@@ -533,3 +533,8 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
   The MCP connection lacks backups:read/backups:write scopes, so backups are created by the owner.
 - Owner's to-do guide (all open items with click-by-click steps + "Say to Claude" lines):
   https://claude.ai/artifact/KXwwGqGRKK6GkpPQTcnU2p
+- CORRECTION 2026-12-19: the Elfsight Google reviews widget WORKS (5.0, 19 reviews, AI summary, cards, "Review us on
+  Google"). It looked empty earlier only because the sandbox blocked Elfsight hosts (static.elfsight.com,
+  core.service.elfsight.com, service-reviews-ultimate.elfsight.com; avatars via phosphor.utils.elfsightcdn.com).
+  Elfsight widget status 1 (active), source = the Google Business place ChIJs3QKbJan2YgRrSFMp5xzVao, min rating 5.
+  Screenshot: webflow/backup/reviews-section-2026-12-19.png. Step 11 needs no action.
