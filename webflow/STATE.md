@@ -588,3 +588,5 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Live GA4 check (sandbox now allows www.googletagmanager.com + region1.google-analytics.com): gtag.js 200; before consent one
   cookieless page_view hit to G-L5TPJY08PQ with gcs=G100 and no _ga cookies; after Accept gcs=G101, cookies _ga and _ga_L5TPJY08PQ set,
   and the booking click sent a batched event hit.
+- 2026-12-19: owner deleted the empty template variable collections text-size, padd gap mar, fonts. "Base collection" (empty) stays:
+  Webflow greys out Delete on the default collection. KPI DRIVER collection intact (49 variables). Nothing published (not needed).
