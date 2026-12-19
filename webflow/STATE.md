@@ -521,3 +521,6 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Open for later: fix Elfsight in the owner's account, replace it with static written reviews (EN/ES), or remove it.
 - Owner to fix Boast caption typos in Boast: "Aquisition Director", "Admin/ Marketing".
 - Step 12 (Search Console) started: live site has no google-site-verification tag yet; sitemap.xml returns 200.
+- Step 12 (Search Console): skipped for now by owner. Plan when resumed: URL-prefix property https://www.kpidriver.com/,
+  HTML-tag method (owner pastes tag; add to site head code, publish live), then submit sitemap.xml.
+- 12-step plan status: 1–6 done; 7 declined; 8 (GA4), 9 (cookie banner), 10 (booking alert), 11 (reviews), 12 deferred.
