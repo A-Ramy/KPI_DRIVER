@@ -515,3 +515,9 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
   returns {"YYYY-MM-DD":{"slots":[...]}} when healthy (keyword "slots"); {} or an error when broken or no open times.
 - Step 10 (booking downtime alert): skipped for now by owner. Options offered: UptimeRobot keyword monitor on the URL
   above (5-min, recommended) or an hourly scheduled check emailing the owner's address.
+
+## 2026-12-19: step 11 testimonials — skipped for now (owner moved on with "What's next")
+- Boast video carousel (7 videos) works. Elfsight Google reviews widget elfsight-app-6ec34f8d-… renders empty (0px).
+- Open for later: fix Elfsight in the owner's account, replace it with static written reviews (EN/ES), or remove it.
+- Owner to fix Boast caption typos in Boast: "Aquisition Director", "Admin/ Marketing".
+- Step 12 (Search Console) started: live site has no google-site-verification tag yet; sitemap.xml returns 200.
