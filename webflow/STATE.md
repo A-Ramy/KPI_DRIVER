@@ -538,3 +538,12 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
   core.service.elfsight.com, service-reviews-ultimate.elfsight.com; avatars via phosphor.utils.elfsightcdn.com).
   Elfsight widget status 1 (active), source = the Google Business place ChIJs3QKbJan2YgRrSFMp5xzVao, min rating 5.
   Screenshot: webflow/backup/reviews-section-2026-12-19.png. Step 11 needs no action.
+
+## 2026-12-19: step 10 booking check set up (owner: "Set up booking check")
+- Scheduled task "KPI DRIVER booking calendar check" (trig_01CsZeVfFaiGumVaSnCBpKbX), hourly at :11 UTC, a fresh cloud
+  session per run on this environment. Checks the slots URL above; healthy = HTTP 200 + at least one slot; a failure is
+  retried after ~2 min. Phone push notification on noteworthy runs.
+- Email alerts ("... is DOWN", max one per 6 h, plus "... is back up") need the Gmail connector on the routine; this
+  session's connector could not be carried over, so the owner adds Gmail at
+  https://claude.ai/code/routines/trig_01CsZeVfFaiGumVaSnCBpKbX. Until then a DOWN run ends with "ALERT: ..." (push).
+- Turn off: same page, toggle off or delete. Healthy check on setup: 200, 21 days, 60 slots.
