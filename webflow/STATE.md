@@ -566,3 +566,4 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Home JSON-LD Organization (EN + ES): same sameAs fix + telephone "+1-786-822-8188". Before: webflow/backup/home-jsonld-before-2026-12-19.json.
 - Business Profile checked by owner: phone (786) 822-8188 and website https://www.kpidriver.com/ match the site.
 - Verified: staging = live apart from these links (5 pages, 0 other diffs); live: 0 of 132 sitemap pages carry the old links.
+- Owner confirmed the Business Profile address matches the site (1858 NW 141st Ave, Pembroke Pines, FL 33028).
