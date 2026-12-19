@@ -524,3 +524,8 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Step 12 (Search Console): skipped for now by owner. Plan when resumed: URL-prefix property https://www.kpidriver.com/,
   HTML-tag method (owner pastes tag; add to site head code, publish live), then submit sitemap.xml.
 - 12-step plan status: 1–6 done; 7 declined; 8 (GA4), 9 (cookie banner), 10 (booking alert), 11 (reviews), 12 deferred.
+
+## 2026-12-19: 9 empty Spanish FAQ items deleted (owner: "delete the Q's")
+- Items Q 1..Q 9 (Spanish variant only, no answer, no page flags) unpublished from live, then deleted.
+  Data saved in webflow/backup/faq-q1-q9-deleted-2026-12-19.json. Their /es/faq/<slug> URLs now 404; sitemap still 132.
+- Checked: https://kpidriver.com/* 301 -> https://www.kpidriver.com/*; http -> https; robots.txt lists the sitemap.
