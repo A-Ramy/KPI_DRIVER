@@ -1,0 +1,362 @@
+{
+ "/": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "Organization",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "US",
+     "addressLocality": "Pembroke Pines",
+     "addressRegion": "FL",
+     "postalCode": "33028",
+     "streetAddress": "1858 NW 141st Ave"
+    },
+    "email": "info@kpidriver.com",
+    "legalName": "KPI DRIVER, LLC",
+    "logo": "https://cdn.prod.website-files.com/68974c57cac027f80fdf883f/6afa14d6fb4d11e63de9d2b5_kd-icon-gauge.png",
+    "name": "KPI DRIVER",
+    "sameAs": [
+     "https://www.linkedin.com/company/kpi-driver",
+     "https://www.youtube.com/@KPI_DRIVER",
+     "https://www.instagram.com/kpi_driver",
+     "https://www.facebook.com/KPIDRIVER/",
+     "https://x.com/KPI_DRIVER",
+     "https://www.tiktok.com/@KPI_DRIVER"
+    ],
+    "slogan": "Make The Gear Shift!",
+    "telephone": "+1-786-822-8188",
+    "url": "https://www.kpidriver.com"
+   },
+   {
+    "@type": "WebSite",
+    "description": "CRM, KPI tracking and AI Suite for real estate investors and their teams.",
+    "inLanguage": "en-US",
+    "name": "KPI DRIVER",
+    "url": "https://www.kpidriver.com"
+   }
+  ]
+ },
+ "/es": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "Organization",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "US",
+     "addressLocality": "Pembroke Pines",
+     "addressRegion": "FL",
+     "postalCode": "33028",
+     "streetAddress": "1858 NW 141st Ave"
+    },
+    "email": "info@kpidriver.com",
+    "legalName": "KPI DRIVER, LLC",
+    "logo": "https://cdn.prod.website-files.com/68974c57cac027f80fdf883f/6afa14d6fb4d11e63de9d2b5_kd-icon-gauge.png",
+    "name": "KPI DRIVER",
+    "sameAs": [
+     "https://www.linkedin.com/company/kpi-driver",
+     "https://www.youtube.com/@KPI_DRIVER",
+     "https://www.instagram.com/kpi_driver",
+     "https://www.facebook.com/KPIDRIVER/",
+     "https://x.com/KPI_DRIVER",
+     "https://www.tiktok.com/@KPI_DRIVER"
+    ],
+    "slogan": "Make The Gear Shift!",
+    "telephone": "+1-786-822-8188",
+    "url": "https://www.kpidriver.com"
+   },
+   {
+    "@type": "WebSite",
+    "description": "CRM, seguimiento de KPIs y AI Suite para inversionistas inmobiliarios y sus equipos.",
+    "inLanguage": "es",
+    "name": "KPI DRIVER",
+    "url": "https://www.kpidriver.com/es"
+   }
+  ]
+ },
+ "/services": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/",
+      "name": "Home",
+      "position": 1
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/services",
+      "name": "Services",
+      "position": 2
+     }
+    ]
+   },
+   {
+    "@type": "SoftwareApplication",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Real estate CRM",
+    "audience": {
+     "@type": "BusinessAudience",
+     "audienceType": "Real estate investors and their teams"
+    },
+    "description": "A real estate CRM with dedicated pipelines, KPI tracking and included access to a nine-tool AI Suite, built by investors for investors.",
+    "featureList": [
+     "Lead capture and acquisitions pipeline",
+     "Bilingual nurture campaigns",
+     "Dispositions pipeline",
+     "Transaction coordination and document signatures",
+     "Contractor and vendor management",
+     "Owned and rental property management",
+     "KPI dashboards",
+     "AI Notes Taker",
+     "AI Sales Coach",
+     "AI Training Coach",
+     "AI Underwriting",
+     "AI Skiptracing",
+     "AI Data Enrichment",
+     "AI Dashboard",
+     "AI Insights",
+     "AI Projections"
+    ],
+    "name": "KPI DRIVER Enterprise Optimization Suite",
+    "operatingSystem": "Web, iOS, Android",
+    "provider": {
+     "@type": "Organization",
+     "name": "KPI DRIVER",
+     "url": "https://www.kpidriver.com"
+    }
+   }
+  ]
+ },
+ "/es/services": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es",
+      "name": "Inicio",
+      "position": 1
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es/services",
+      "name": "Servicios",
+      "position": 2
+     }
+    ]
+   },
+   {
+    "@type": "SoftwareApplication",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "CRM inmobiliario",
+    "audience": {
+     "@type": "BusinessAudience",
+     "audienceType": "Inversionistas inmobiliarios y sus equipos"
+    },
+    "description": "Un CRM inmobiliario con pipelines dedicados, seguimiento de KPIs y acceso incluido a una AI Suite de nueve herramientas, creado por inversionistas para inversionistas.",
+    "featureList": [
+     "Captura de leads y pipeline de adquisiciones",
+     "Campañas de nurture bilingües",
+     "Pipeline de disposiciones",
+     "Coordinación de transacciones y firma de documentos",
+     "Gestión de contratistas y proveedores",
+     "Gestión de propiedades propias y en renta",
+     "Tableros de KPIs",
+     "AI Notes Taker",
+     "AI Sales Coach",
+     "AI Training Coach",
+     "AI Underwriting",
+     "AI Skiptracing",
+     "AI Data Enrichment",
+     "AI Dashboard",
+     "AI Insights",
+     "AI Projections"
+    ],
+    "inLanguage": "es",
+    "name": "KPI DRIVER Enterprise Optimization Suite",
+    "operatingSystem": "Web, iOS, Android",
+    "provider": {
+     "@type": "Organization",
+     "name": "KPI DRIVER",
+     "url": "https://www.kpidriver.com"
+    },
+    "url": "https://www.kpidriver.com/es/services"
+   }
+  ]
+ },
+ "/services/crm": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/",
+      "name": "Home",
+      "position": 1
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/services",
+      "name": "Services",
+      "position": 2
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/services/crm",
+      "name": "CRM",
+      "position": 3
+     }
+    ]
+   }
+  ]
+ },
+ "/es/services/crm": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es",
+      "name": "Inicio",
+      "position": 1
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es/services",
+      "name": "Servicios",
+      "position": 2
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es/services/crm",
+      "name": "CRM",
+      "position": 3
+     }
+    ]
+   }
+  ]
+ },
+ "/services/ai-suite": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/",
+      "name": "Home",
+      "position": 1
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/services",
+      "name": "Services",
+      "position": 2
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/services/ai-suite",
+      "name": "AI Suite",
+      "position": 3
+     }
+    ]
+   }
+  ]
+ },
+ "/es/services/ai-suite": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es",
+      "name": "Inicio",
+      "position": 1
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es/services",
+      "name": "Servicios",
+      "position": 2
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es/services/ai-suite",
+      "name": "AI Suite",
+      "position": 3
+     }
+    ]
+   }
+  ]
+ },
+ "/services/ai-agent": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/",
+      "name": "Home",
+      "position": 1
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/services",
+      "name": "Services",
+      "position": 2
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/services/ai-agent",
+      "name": "AI Agent",
+      "position": 3
+     }
+    ]
+   }
+  ]
+ },
+ "/es/services/ai-agent": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es",
+      "name": "Inicio",
+      "position": 1
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es/services",
+      "name": "Servicios",
+      "position": 2
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.kpidriver.com/es/services/ai-agent",
+      "name": "AI Agent",
+      "position": 3
+     }
+    ]
+   }
+  ]
+ }
+}

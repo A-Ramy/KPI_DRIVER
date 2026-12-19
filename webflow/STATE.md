@@ -594,3 +594,15 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Owner-requested one-shot reminders (push notification, no connectors, no tools):
   trig_01SAnFfysGtaNAZzAzfRLmTJ "Reminder: mark GA4 key events" 2026-12-21 13:00 ET;
   trig_01S1VpoAzaKiw1d9LVFxP1DW "Reminder: check Search Console indexing" 2027-01-05 13:00 ET.
+
+## 2026-12-19: FAQPage structured data LIVE (owner: "Add the FAQ markup")
+- Added a FAQPage node (questions/answers copied from the visible <details> FAQ) to the existing JSON-LD @graph on
+  Home, Services, CRM, AI Suite, AI Agent, in EN and ES (10 page-locales). Contact repeats Home's FAQ, so it is excluded.
+- Counts: Home 8, Services 7, CRM 7, AI Suite 10, AI Agent 8 (same in ES). Existing Organization/WebSite/Breadcrumb/
+  SoftwareApplication nodes untouched.
+- Staging: schema questions = visible questions on all 10; HTML vs live identical outside JSON-LD (12 pages checked).
+  Live: same check passed after publish.
+- Backups: webflow/backup/jsonld-before-faq-2026-12-19.json (to revert), jsonld-after-faq-2026-12-19.json.
+- If an FAQ question/answer is edited on the page, update the matching JSON-LD (Page settings > Schema markup) too.
+- Note: Google shows FAQ rich results only for authoritative government/health sites since 2023; the markup mainly
+  helps Bing, Copilot and AI answer engines.
