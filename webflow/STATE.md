@@ -557,3 +557,4 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
   from Google), redirects 4 (normal), 404 1 (old URL), crawled-not-indexed 4 (time).
 - Fix: owner changed Webflow robots.txt to "User-agent: * / Disallow:" (Site settings > SEO). Live robots.txt verified;
   /thank-you and /es/thank-you keep <meta name="robots" content="noindex">. Owner to click Validate fix.
+- Bing Webmaster Tools: site imported from Search Console and sitemap submitted by the owner (2026-12-19).
