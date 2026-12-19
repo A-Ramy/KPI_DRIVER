@@ -531,3 +531,5 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Checked: https://kpidriver.com/* 301 -> https://www.kpidriver.com/*; http -> https; robots.txt lists the sitemap.
 - Site backup saved by the owner in Webflow (Site settings > Backups), 2026-12-19, after steps 1-6 + cleanup.
   The MCP connection lacks backups:read/backups:write scopes, so backups are created by the owner.
+- Owner's to-do guide (all open items with click-by-click steps + "Say to Claude" lines):
+  https://claude.ai/artifact/KXwwGqGRKK6GkpPQTcnU2p
