@@ -549,3 +549,11 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
 - Turn off: same page, toggle off or delete. Healthy check on setup: 200, 21 days, 60 slots.
 - 2026-12-19 later: owner "I do not need the paid checks at all" -> scheduled task trig_01CsZeVfFaiGumVaSnCBpKbX deleted.
   Step 10 is open again; only the free UptimeRobot keyword monitor (owner sets up) is wanted. No paid/scheduled checks.
+
+## 2026-12-19: step 12 Search Console (owner, guided)
+- Search Console was already set up (domain property kpidriver.com, owner's Google account): ~21 clicks/month,
+  21 indexed / 15 not indexed. No sitemap had ever been submitted -> owner submitted https://www.kpidriver.com/sitemap.xml.
+- Not-indexed reasons: robots.txt block 6 + "indexed though blocked" 1 (the noindex thank-you page, which robots.txt hid
+  from Google), redirects 4 (normal), 404 1 (old URL), crawled-not-indexed 4 (time).
+- Fix: owner changed Webflow robots.txt to "User-agent: * / Disallow:" (Site settings > SEO). Live robots.txt verified;
+  /thank-you and /es/thank-you keep <meta name="robots" content="noindex">. Owner to click Validate fix.
