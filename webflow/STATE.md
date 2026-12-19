@@ -547,3 +547,5 @@ Owner: "yes to A, B, C". Record of everything removed: webflow/backup/old-templa
   session's connector could not be carried over, so the owner adds Gmail at
   https://claude.ai/code/routines/trig_01CsZeVfFaiGumVaSnCBpKbX. Until then a DOWN run ends with "ALERT: ..." (push).
 - Turn off: same page, toggle off or delete. Healthy check on setup: 200, 21 days, 60 slots.
+- 2026-12-19 later: owner "I do not need the paid checks at all" -> scheduled task trig_01CsZeVfFaiGumVaSnCBpKbX deleted.
+  Step 10 is open again; only the free UptimeRobot keyword monitor (owner sets up) is wanted. No paid/scheduled checks.
